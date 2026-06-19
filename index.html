@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prabu K - Backend Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="desktop-nav">
+        <div class="logo">Prabu K</div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience-section">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Prabu K</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-overlay" onclick="toggleMenu()"></div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                <li><a href="#experience-section" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="profile">
+        <div class="section__pic-container fade-in">
+            <img src="./assets/KDP.png" alt="Prabu K" />
+        </div>
+        <div class="section__text fade-in">
+            <p class="section__text__p1">Hello, I'm</p>
+            <h1 class="title">Prabu K</h1>
+            <p class="section__text__p2">
+                <span class="typewriter">Backend</span> Developer
+            </p>
+            <div class="btn-container">
+                <button class="btn btn-color-1" onclick="window.open('./assets/Prabu_Python%20Developer_Resume.pdf')">
+                    Download CV
+                </button>
+                <button class="btn btn-color-2" onclick="location.href='#contact'">
+                    Contact Me
+                </button>
+            </div>
+            <div id="socials-container">
+                <img src="./assets/linkedin.png" alt="LinkedIn" class="icon"
+                    onclick="location.href='https://www.linkedin.com/in/prabu-k001/'" />
+                <img src="./assets/github.png" alt="GitHub" class="icon"
+                    onclick="location.href='https://github.com/Kprabu2001'" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-header fade-in">
+            <p class="section__text__p1">Get To Know More</p>
+            <h1 class="title">About Me</h1>
+        </div>
+        <div class="section-container">
+            <div class="about-details-container fade-in">
+                <div class="about-containers">
+                    <div class="details-container">
+                        <img src="./assets/experience.png" alt="Experience" class="icon" />
+                        <h3>Experience</h3>
+                        <p>Software Development Intern<br />Tangerine Ventures Pvt. Ltd</p>
+                    </div>
+                    <div class="details-container">
+                        <img src="./assets/education.png" alt="Education" class="icon" />
+                        <h3>Education</h3>
+                        <p>MCA - 83%<br />BCA - 79%</p>
+                    </div>
+                </div>
+                <div class="text-container">
+                    <p>
+                        Backend Developer with hands-on experience building scalable REST APIs using Python and FastAPI. Expertise in JWT/OAuth 2.0 authentication, Email OTP verification, multi-tenant systems, PostgreSQL, and production-ready API design.
+                        <br /><br />
+                        Completed MCA from Adhiparasakthi Engineering College and interned at Tangerine Ventures Pvt. Ltd, where I developed 15+ REST APIs and built secure multi-tenant authentication systems. Also built a full-stack AI Resume Analyzer app with FastAPI, PostgreSQL, and LLM integration.
+                        <br /><br />
+                        Seeking a Backend / Python Developer role to leverage technical skills and contribute to innovative solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-header">
+            <p class="section__text__p1">Explore My</p>
+            <h1 class="title">Skills</h1>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Programming Languages</h3>
+                <div class="skill-items">
+                    <span class="skill-tag expert">Python</span>
+                    <span class="skill-tag expert">SQL</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Backend & Databases</h3>
+                <div class="skill-items">
+                    <span class="skill-tag expert">FastAPI</span>
+                    <span class="skill-tag expert">REST APIs</span>
+                    <span class="skill-tag expert">PostgreSQL</span>
+                    <span class="skill-tag expert">SQLAlchemy</span>
+                    <span class="skill-tag">Async/Await</span>
+                    <span class="skill-tag">Microservices</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Auth & Security</h3>
+                <div class="skill-items">
+                    <span class="skill-tag expert">JWT / OAuth 2.0</span>
+                    <span class="skill-tag expert">Email OTP</span>
+                    <span class="skill-tag expert">Custom Middleware</span>
+                    <span class="skill-tag expert">Password Hashing</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & DevOps</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Git / GitHub</span>
+                    <span class="skill-tag">Nginx</span>
+                    <span class="skill-tag">Streamlit</span>
+                    <span class="skill-tag">Swagger</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience-section">
+        <div class="section-header fade-in">
+            <p class="section__text__p1">My Previous</p>
+            <h1 class="title">Experience</h1>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item fade-in">
+                <div class="timeline-date">Nov 2025 - Feb 2026</div>
+                <h3 class="timeline-role">Software Development Intern</h3>
+                <p class="timeline-company">Tangerine Ventures Pvt. Ltd</p>
+                <ul class="timeline-list">
+                    <li>Developed 15+ REST APIs using Python and FastAPI for user requests and data operations</li>
+                    <li>Built secure multi-tenant authentication system using JWT tokens (access + refresh tokens)</li>
+                    <li>Integrated Google login and Email OTP verification for multiple login options</li>
+                    <li>Designed and managed PostgreSQL database with 10+ tables for application data</li>
+                    <li>Created custom middleware to validate requests and protect API endpoints</li>
+                    <li>Collaborated using Git for version control and participated in code reviews</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="section-header fade-in">
+            <p class="section__text__p1">Browse My Recent</p>
+            <h1 class="title">Projects</h1>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card fade-in">
+                <img src="./assets/Picture2.png" alt="Resume Analyzer AI" class="project-card-img" />
+                <div class="project-card-body">
+                    <h3 class="project-card-title">Resume Analyzer AI</h3>
+                    <div class="project-card-tech">
+                        <span>FastAPI</span>
+                        <span>PostgreSQL</span>
+                        <span>Streamlit</span>
+                        <span>Groq API</span>
+                        <span>LLaMA 3.3 70B</span>
+                    </div>
+                    <p class="project-card-desc">
+                        Full-stack web app that analyzes resumes using AI. Users upload PDFs, the app extracts info and scores across 6 categories. Includes JD matching, AI chatbot career coach, JWT auth, and RESTful API endpoints.
+                    </p>
+                    <div class="project-card-btns">
+                        <button class="project-btn primary"
+                            onclick="location.href='https://github.com/Kprabu2001/Resume-Analyser-AI'">
+                            GitHub
+                        </button>
+                        <button class="project-btn"
+                            onclick="location.href='https://github.com/Kprabu2001/Resume-Analyser-AI'">
+                            Live Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <img src="./assets/Picture1.png" alt="Ransomware Defense" class="project-card-img" />
+                <div class="project-card-body">
+                    <h3 class="project-card-title">Proactive Defensive Strategy Against Ransomware</h3>
+                    <div class="project-card-tech">
+                        <span>Python</span>
+                        <span>Bootstrap</span>
+                        <span>MySQL</span>
+                        <span>Security</span>
+                    </div>
+                    <p class="project-card-desc">
+                        Security system to detect and prevent ransomware attacks. Real-time file monitoring, suspicious activity tracking, web dashboard for alerts and system status with MySQL threat history logging.
+                    </p>
+                    <div class="project-card-btns">
+                        <button class="project-btn primary"
+                            onclick="location.href='https://github.com/Kprabu2001/Proactive-Defensive-Strategy-against-Ransomware-Threats-using--RanGAN-and-Hash-Conceal-'">
+                            GitHub
+                        </button>
+                        <button class="project-btn"
+                            onclick="location.href='https://github.com/Kprabu2001/Proactive-Defensive-Strategy-against-Ransomware-Threats-using--RanGAN-and-Hash-Conceal-'">
+                            Live Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-header fade-in">
+            <p class="section__text__p1">Get in Touch</p>
+            <h1 class="title">Contact Me</h1>
+        </div>
+        <div class="contact-info-upper-container fade-in">
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="Email" class="contact-icon" />
+                <p><a href="mailto:kprabu152001@gmail.com">kprabu152001@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/linkedin.png" alt="LinkedIn" class="contact-icon" />
+                <p><a href="https://www.linkedin.com/in/prabu-k001/">LinkedIn</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience-section">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <p>Copyright &copy; 2026 Prabu K. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
